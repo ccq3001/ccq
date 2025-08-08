@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   version="1.1"
+   width="150px"
+   height="157px"
+   id="svg60"
+   sodipodi:docname="ccq.svg"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   inkscape:export-filename="/home/claudio/src/ccq/docs/img/ccq.png"
+   inkscape:export-xdpi="626.14001"
+   inkscape:export-ydpi="626.14001"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs64" />
+  <sodipodi:namedview
+     id="namedview62"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     showgrid="false"
+     inkscape:zoom="4.8471338"
+     inkscape:cx="74.889618"
+     inkscape:cy="78.499999"
+     inkscape:window-width="1553"
+     inkscape:window-height="1014"
+     inkscape:window-x="1541"
+     inkscape:window-y="223"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg60" />
+  <path
+     style="fill:#000000;stroke:#777777"
+     d="M 77,1 149,24 145.82003,141.84088 125.82962,128.41511 77,156 7,118 1,24 Z"
+     id="path2"
+     sodipodi:nodetypes="cccccccc" />
+  <path
+     style="fill:#0000ff"
+     d="M 3,27 22,35 23,65 5,56"
+     id="path4" />
+  <path
+     style="fill:#0000ff"
+     d="M 25,36 46,45 47,76 26,66"
+     id="path6" />
+  <path
+     style="fill:#0000ff"
+     d="m 49,46 25,9 V 88 L 50,77"
+     id="path8" />
+  <path
+     style="fill:#0000ff"
+     d="M 5,60 23,69 24,97 7,88"
+     id="path10" />
+  <path
+     style="fill:#000000"
+     d="M 26,70 47,80 48,109 27,98"
+     id="path12" />
+  <path
+     style="fill:#000000"
+     d="m 50,81 24,11 v 30 L 51,110"
+     id="path14" />
+  <path
+     style="fill:#0000ff"
+     d="m 7,91 17,10 1,25 -16,-9"
+     id="path16" />
+  <path
+     style="fill:#0000ff"
+     d="m 27,102 21,11 v 25 L 28,127"
+     id="path18" />
+  <path
+     style="fill:#0000ff"
+     d="m 51,114 23,12 v 26 L 51,139"
+     id="path20" />
+  <path
+     style="fill:#ffcc00"
+     d="M 29,18 48,24 23,32 4,25"
+     id="path22" />
+  <path
+     style="fill:#ffcc00"
+     d="M 56,10 73,16 51,23 33,17"
+     id="path24" />
+  <path
+     style="fill:#ffcc00"
+     d="M 77,3 95,9 76,15 58,9"
+     id="path26" />
+  <path
+     style="fill:#ffcc00"
+     d="M 50,25 73,33 48,42 25,33"
+     id="path28" />
+  <path
+     style="fill:#000000"
+     d="M 76,17 99,24 76,32 54,24"
+     id="path30" />
+  <path
+     style="fill:#ffcc00"
+     d="m 97,10 23,7 -19,6 -22,-7"
+     id="path32" />
+  <path
+     style="fill:#ffcc00"
+     d="m 76,34 24,9 -24,9 -25,-9"
+     id="path34" />
+  <path
+     style="fill:#000000"
+     d="m 101,25 25,8 -23,9 -24,-9"
+     id="path36" />
+  <path
+     style="fill:#ffcc00"
+     d="m 122,18 24,7 -17,7 -25,-8"
+     id="path38" />
+  <path
+     style="fill:#ff0000"
+     d="M 77,87 101,77 102,45 77,55"
+     id="path40" />
+  <path
+     style="fill:#ff0000"
+     d="m 126,36 -1,30 -21,10 1,-31"
+     id="path42" />
+  <path
+     style="fill:#ff0000"
+     d="m 147,27 -1,29 -18,9 1,-30"
+     id="path44" />
+  <path
+     style="fill:#ff0000"
+     d="m 77,122 23,-12 1,-29 -24,10"
+     id="path46" />
+  <path
+     style="fill:#000000"
+     d="m 125,70 -1,28 -21,11 1,-29"
+     id="path48" />
+  <path
+     style="fill:#ff0000"
+     d="m 146,60 -1,27 -18,10 1,-28"
+     id="path50" />
+  <path
+     style="fill:#ff0000"
+     d="m 77,153 22,-12 1,-27 -23,12"
+     id="path52" />
+  <path
+     style="fill:#ff0000"
+     d="m 124,102 -1,26 -21,12 1,-27"
+     id="path54" />
+  <path
+     style="fill:#ff0000"
+     d="M 145,90 144,138.69229 126,126 l 1,-26"
+     id="path56"
+     sodipodi:nodetypes="cccc" />
+</svg>

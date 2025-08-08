@@ -1,0 +1,22 @@
+site_name: CCQ
+copyright: "2025 CCQ @ Mensus.net"
+nav:
+  - Home: README.md
+  - Installation: installation.md
+  - User Guide:
+    - Getting Started: getting_started.md
+    - Objects: objects.md
+    - Transformation: transformations.md
+    - 2D Objects: 3d_objects.md
+    - 3D Objects: 3d_objects.md
+    - Operations: operations.md
+  - Reference:
+    - Geometry: geometry-reference.md
+    - Solid Objects: solid-reference.md
+  - About:
+    - About: about.md
+    - License:  gpl-3.0.md
+  
+plugins:
+  - search
+  - mkdocstrings

@@ -1,0 +1,34 @@
+#!/bin/bash
+
+cd $(dirname "$0")
+cd ..
+
+start=$(date +%s)
+failures=0
+tot=$(ls tests/*.py | wc -l)
+count=0
+for i in tests/*.py
+do
+    count=$((count+1))
+    echo -e "\e[34m************* Running Test Collection $count/$tot: \e[1m$i\e[0m"
+
+    python3 $i
+    if [ $? -ne 0 ]
+    then
+        failures=$((failures+1))
+    fi
+done
+
+end=$(date +%s)
+duration=$((end-start))
+d=$(date -d@${duration} -u +%T)
+echo
+echo "TEST RUN COMPLETE IN ${d}h"
+if [ $failures -gt 0 ]
+then
+    echo -e "\e[1m$((tot-failures)) TEST COLLECTIONS PASSED\e[0m"
+    echo -e "\e[31;1m$failures TEST COLLECTION(S) FAILED\e[0m"
+    exit 1
+fi
+echo -e "\e[32;1mALL $tot TEST COLLECTIONS PASSED\e[0m"
+exit 0

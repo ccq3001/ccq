@@ -1,0 +1,3 @@
+[submodule "repos/cq_gears"]
+	path = repos/cq_gears
+	url = https://github.com/meadiode/cq_gears

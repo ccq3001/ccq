@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel", "mkdocs", "mkdocstrings[python]"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ccq"
+version = "0.1.0"
+description = "3D CAD in python code, using CadQuery"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "cadquery>=2.5.2",
+    "numpy",
+    "matplotlib",
+    "unittest",
+    "cq-editor=0.5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "pytest-xvfb",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ccq*"]
+
+[project.scripts]                                                                                                            
+test-all = "tests.run_all:main"
+run-test = "tests.run_single:main"
